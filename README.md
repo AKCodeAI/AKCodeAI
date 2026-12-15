@@ -1,34 +1,28 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Abdulkhaliq. Aspiring AI engineer / data science &amp; ML / building real-world projects.">
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akcodeai"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=akcodeai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=akcodeai&mode=dark&v=2026-11-11" width="100%" alt="Abdulkhaliq's repositories as a metro map, one line per language" />
+</picture></a>
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build real-world AI and ML projects while I learn. Focused on Python, computer vision, and generative AI. Currently building FYP_ARIA. Aspiring AI engineer from Pakistan, learning data science, machine learning, computer vision, and generative AI by building real-world projects. My repos document what I&#x27;m building and learning along the way. Right now: building FYP_ARIA and exploring generative AI.">
-</p>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p align="center">
-  <a href="https://github.com/AKCodeAI"><img src="assets/link-1.svg" width="96%" alt="GitHub AKCodeAI"></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=akcodeai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=akcodeai&mode=dark&v=2026-11-11" width="100%" alt="About Abdulkhaliq: Aspiring AI Engineer | Data Science &amp;amp; Machine Learning | Python | Computer Vision | Generative AI | Learning by building real-world projects" />
+</picture>
 
-<p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
-</p>
+<a href="https://github.com/AKCodeAI/FYP_ARIA"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=0&r=FYP_ARIA&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=0&r=FYP_ARIA&mode=dark&v=2026-11-11" width="49%" alt="FYP_ARIA: " /></picture></a> <a href="https://github.com/AKCodeAI/vidvault-dashboard-8x2kkl"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=1&r=vidvault-dashboard-8x2kkl&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=1&r=vidvault-dashboard-8x2kkl&mode=dark&v=2026-11-11" width="49%" alt="vidvault-dashboard-8x2kkl: that is YouTube video dashboard " /></picture></a>
+<a href="https://github.com/AKCodeAI/Speakify"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=2&r=Speakify&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=2&r=Speakify&mode=dark&v=2026-11-11" width="49%" alt="Speakify: " /></picture></a> <a href="https://github.com/AKCodeAI/AKCodeAI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=3&r=AKCodeAI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=akcodeai&i=3&r=AKCodeAI&mode=dark&v=2026-11-11" width="49%" alt="AKCodeAI: My AI/ML learning journey 🚀" /></picture></a>
 
-<p align="center">
-  <a href="https://github.com/AKCodeAI/FYP_ARIA"><img src="assets/project-1.svg" width="49%" alt="FYP_ARIA: My final year project — an AI-powered system (details you can confirm)."></a>
-  <a href="https://github.com/AKCodeAI/vidvault-dashboard-8x2kkl"><img src="assets/project-2.svg" width="49%" alt="vidvault-dashboard-8x2kkl: A YouTube video dashboard for organizing and tracking videos."></a>
-  <a href="https://github.com/AKCodeAI/Speakify"><img src="assets/project-3.svg" width="49%" alt="Speakify: A web app project (description you can confirm)."></a>
-  <a href="https://github.com/AKCodeAI/AKCodeAI"><img src="assets/project-4.svg" width="49%" alt="AKCodeAI: My AI/ML learning journey, experiments, and notes."></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=akcodeai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=akcodeai&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, JavaScript, HTML, CSS, Shell" />
+</picture>
 
-<p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: python, pytorch, tensorflow, opencv, sklearn, js, html, css, git, github, linux, vscode">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=akcodeai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=akcodeai&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="AKCodeAI's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
-</p>
+<a href="https://github.com/akcodeai">GitHub</a>
 
-<p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of AKCodeAI's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
-</p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akcodeai">GitSkins</a></sub>
